@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-paper: #F7F5F0;
+  --color-paper-warm: #F0EDE6;
+  --color-slate-zen: #5C6B73;
+  --color-accent-sage: #8B9F82;
+  --shadow-soft: 0 4px 24px -4px rgba(45, 52, 54, 0.06), 0 8px 48px -8px rgba(45, 52, 54, 0.04);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-sans text-slate-zen antialiased bg-paper;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+/* Glass panel utility */
+.glass {
+  @apply bg-white/70 backdrop-blur-glass shadow-glass border border-white/50;
+}
+
+/* Selection */
+::selection {
+  @apply bg-accent-sage/30 text-accent-ink;
+}
